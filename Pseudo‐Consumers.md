@@ -1,0 +1,1 @@
+Pseudo-Consumers are autonomous humanoids resembling consumers in ecosystems. Pseudo-Consumers
